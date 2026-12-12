@@ -1,0 +1,14 @@
+{
+  "name": "Kota Gelap 3D",
+  "short_name": "Kota Gelap",
+  "start_url": "game.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#101318",
+  "theme_color": "#101318",
+  "icons": [
+    { "src": "icon-192%20(1).png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512%20(1).png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
